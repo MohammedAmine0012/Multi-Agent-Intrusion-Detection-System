@@ -127,7 +127,3 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
-
-# Allow tiny sample data files to be versioned
-!sample_data/
-!sample_data/*.csv
