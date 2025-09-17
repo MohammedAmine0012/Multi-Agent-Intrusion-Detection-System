@@ -34,6 +34,41 @@ A distributed intrusion detection system that monitors network traffic across mu
    - `SSH_CICIDS2017.csv`
    - `FTP_CICIDS2017.csv`
 
+## Dataset
+
+The full dataset used for training comes from the CICIDS2017 benchmark. Due to size limits, the dataset is not stored in this repository.
+
+- Official page: https://www.unb.ca/cic/datasets/ids-2017.html
+- Mirror/converted CSVs are also widely available on Kaggle and academic mirrors.
+
+Place the following CSVs in the project root when you want to train or evaluate models:
+
+- `HTTP_CICIDS2017.csv`
+- `SSH_CICIDS2017.csv`
+- `FTP_CICIDS2017.csv`
+
+Notes:
+- If you use Git, do not commit these files. They are large and are ignored via `.gitignore`. Use Git LFS if you must version them.
+- Models saved as `model_*.joblib` are also considered large artifacts. Prefer re-training locally.
+
+## Sample Data
+
+A tiny sample file is provided in `sample_data/` to quickly test pandas loading and scripts without downloading the full dataset:
+
+- `sample_data/HTTP_CICIDS2017_sample.csv`
+
+This file is intentionally small and not suitable for training. It is included in the repository by exception rules in `.gitignore`.
+
+## Quick Verification
+
+You can run a quick environment check to ensure required packages are installed and the Flask orchestrator can be imported:
+
+```bash
+python quick_check.py
+```
+
+This will print library versions and basic status checks. For a full run, follow the Usage section below.
+
 ## Usage
 
 ### Training the Models
